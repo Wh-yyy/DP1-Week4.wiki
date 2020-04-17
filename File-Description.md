@@ -1,3 +1,33 @@
+# Main Game Files
+#### DeploymentController.vb
+- Manages player input and produce corresponding actions during deployment phase
+- Draws deployment screen and shows current state
+#### DiscoveryController.vb
+- Handles player input during discovery phase and manage actions in battle phase
+- Draws game screen for attack phase
+#### EndingGameController.vb
+- Manages and draws game ending screen and shows game result
+- Allows user to read high scores
+#### GameController.vb
+- Controls the interaction between gameplay and user input and displays current state of the game
+- Manage gameplay settings, game resources and game actions
+#### GameLogic.vb
+- Draws game window and manage game resources
+#### GameResources.vb
+- Manipulate assets such as fonts, images, sound, text and animation
+#### GameState.vb
+- Returns current game state
+#### HighScoreController.vb
+- Display and manages user input and high scores
+- Sort high scores and read/write into text file
+#### MenuController.vb
+- Display and handles menu interactions
+- Process user input and display corresponding state, screen and action
+#### UtilityFunctions.vb
+- Manages mouse methods and drawings such as game screen, objects, and animation 
+
+
+
 # Model
 The model files are located inside **src** folder
 
