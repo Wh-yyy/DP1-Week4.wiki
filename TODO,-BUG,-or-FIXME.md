@@ -25,11 +25,13 @@ List of all TODO, BUG, or FIXME codes in the codebase:
 -----Line 147: FIXME
 
 * GameController.vb
+
 -----Line 84: FIXME
 
 -----Line 96: FIXME
 
 *MenuController.vb
+
 -----Line 117: TODO
 
 -----Line 127: TODO
@@ -39,6 +41,7 @@ List of all TODO, BUG, or FIXME codes in the codebase:
 -----Line 175: BUG
 
 *UtilityFunctions.vb
+
 -----Line 101: TODO
 
 -----Line 121: BUG
